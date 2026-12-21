@@ -22,7 +22,7 @@ I combine software development, product vision and business acumen, with a backg
 ## 🌐 Find me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucaszorzin)
-[![AgendaFit](https://img.shields.io/badge/AgendaFit-agendafit.app-black)](https://agendafit.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-lucaszorzin.vercel.app-black)](https://lucaszorzin.vercel.app)
 
 ## 💻 Tech Stack
 
